@@ -68,6 +68,7 @@ Predicted Price: ₹53.10 Lakhs
 
 The following graph shows the actual house prices against the prices predicted by the Linear Regression model.
 
+![Actual vs Predicted House Prices](results/actual_vs_predicted.png)
 
 
  Project Files
